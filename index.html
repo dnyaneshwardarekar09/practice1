@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="shortcut icon" href="profile.jpg" type="image/x-icon">
+  <title>Dnyaneshwar Vishwambhar Darekar | Web Developer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container header-container">
+      <h1 class="logo">Dnyaneshwar</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="nav-toggle">☰</button>
+      </nav>
+    </div>
+  </header>
+
+<section id="hero">
+  <div class="container hero-content">
+    <a href="https://linkedin.com/in/dnyaneshwardarekar" target="_blank">
+      <img src="profile.jpg" alt="Dnyaneshwar Darekar" class="profile-img">
+    </a>
+    <h2>Hi, I'm <span>Dnyaneshwar Darekar</span></h2>
+    <p>Web Developer | Front-End Engineer | UI Enthusiast</p>
+
+    <div class="social-icons">
+  <a href="https://github.com/dnyaneshwardarekar09" target="_blank" class="icon-link" title="GitHub">
+    <i class="fab fa-github"></i>
+  </a>
+  <a href="https://www.linkedin.com/in/dnyaneshwar-darekar-a79814284/" target="_blank" class="icon-link" title="LinkedIn">
+    <i class="fab fa-linkedin"></i>
+  </a>
+</div>
+
+    <a href="#contact" class="btn">Get in Touch</a>
+  </div>
+</section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p>
+        I am a dedicated and detail-oriented web developer skilled in HTML, CSS, JavaScript, and creating responsive user interfaces.
+        I am passionate about building clean, functional, and user-friendly websites that make an impact.
+      </p>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Inventory Management System</h3>
+          <p>Web app to manage stock, categories, and reports with a clean UI for real-time inventory tracking.</p>
+        </div>
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>Fully responsive personal portfolio website built with HTML, CSS, and JavaScript to showcase skills and projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+         <input type="hidden" name="access_key" value="ab1779cb-0bf1-4b74-b91c-fee41e82e4fb">
+        <input  id="name" type="name" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" id="email" placeholder="Your Email" required />
+        <textarea name="message" id="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <p id="form-response"></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Dnyaneshwar Darekar. All rights reserved.</p>
+      
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+"""
+
